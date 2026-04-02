@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Trakio</title>
+
+    <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@300;400;600;700&family=Space+Grotesk:wght@500;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="container">
+
+    <h1 class="title">Trakio.</h1>
+    <p class="subtitle">Deadlines. Done Right.</p>
+
+    <div class="hint">
+        Add Your Projects And Tasks To Generate Your Productivity Dashboard
+    </div>
+
+    <div class="box">
+        <h2>Your Name</h2>
+        <input id="username" placeholder="Enter your name">
+    </div>
+
+    <div class="box">
+        <h2>Add Project</h2>
+        <input id="projectName" placeholder="Eg: Internship Project">
+        <button onclick="addProject()">Add Project</button>
+    </div>
+
+    <div class="box">
+        <h2>Add Task</h2>
+
+        <select id="projectSelect"></select>
+
+        <input id="taskName" placeholder="Eg: Build Login Page">
+
+        <!-- 🔥 CUSTOM CALENDAR -->
+        <input id="taskDeadline" placeholder="Select Deadline" readonly onclick="openCalendar()">
+
+        <div id="calendarBox" class="calendar hidden">
+            <div class="calendar-header">
+                <button onclick="prevMonth()">‹</button>
+                <span id="monthYear"></span>
+                <button onclick="nextMonth()">›</button>
+            </div>
+
+            <div id="calendarDays" class="calendar-days"></div>
+
+            <input type="time" id="timePicker">
+
+            <button onclick="setDeadline()">Set Deadline</button>
+        </div>
+
+        <select id="submissionType" onchange="handleSubmissionChange()">
+            <option value="Google Classroom">Google Classroom</option>
+            <option value="LMS">LMS</option>
+            <option value="Physical">Physical Submission</option>
+            <option value="Other">Other</option>
+        </select>
+
+        <input id="customSubmission" placeholder="Enter submission type" style="display:none;">
+
+        <button onclick="addTask()">Add Task</button>
+    </div>
+
+
+    <div class="box">
+        <h2>Preview</h2>
+        <div id="preview"></div>
+    </div>
+
+    <button class="main-btn" onclick="goDashboard()">Go To Dashboard</button>
+
+</div>
+
+<script src="script.js" defer></script>
+</body>
+</html>

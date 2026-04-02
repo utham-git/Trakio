@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Trakio</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="container">
+
+<h1 class="title">Trakio.</h1>
+ <p class="subtitle">Deadlines. Done Right.</p>
+
+
+<div class="stats">
+
+<div class="card total" id="totalCard">
+<h2 id="totalTasks"></h2>
+<p>Total Tasks</p>
+<div class="hover-box" id="totalList"></div>
+</div>
+
+<div class="card done" id="doneCard">
+<h2 id="doneTasks"></h2>
+<p>Tasks Done</p>
+<div class="hover-box" id="doneList"></div>
+</div>
+
+<div class="card pending" id="pendingCard">
+<h2 id="pendingTasks"></h2>
+<p>Pending</p>
+<div class="hover-box" id="pendingList"></div>
+</div>
+
+<div class="card overdue" id="overdueCard">
+<h2 id="overdueTasks"></h2>
+<p>Overdue</p>
+<div class="hover-box" id="overdueList"></div>
+</div>
+
+</div>
+
+<div class="panel">
+<h2>Tasks</h2>
+<div id="taskList"></div>
+</div>
+
+<div class="panel">
+<h2>Insights</h2>
+<ul id="insights"></ul>
+</div>
+
+<div class="panel">
+<h2>Execution Log</h2>
+<div id="completedTasks"></div>
+</div>
+
+<div style="text-align:center;margin-top:20px;">
+<button class="main-btn" onclick="goSetup()">Return to Setup</button>
+</div>
+
+</div>
+
+<script src="dashboard.js"></script>
+</body>
+</html>
